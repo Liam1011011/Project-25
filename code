@@ -11,17 +11,20 @@ void setup()
 void displayMicros()
 {
   Serial.write("micros() = ");
+  Serial.println(":)");
+  delay(500);
 }
+
 
 void displayMillis()
 {
   Serial.write("millis() = ");
+  Serial.println(":(");
+  delay(500);
 }
 
 void loop()
 {
-  Serial.println(":)");
-  delay(500);
-  Serial.println(":(");
-  delay(500);
+ 
+
 }
